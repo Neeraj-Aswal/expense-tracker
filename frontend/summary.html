@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spending Summary - Expense Tracker</title>
+
+    <link rel="stylesheet" href="css/summary.css">
+</head>
+<body>
+
+    <div class="summary-container">
+
+        <h1>Spending Summary</h1>
+        <p>Understand your spending habits.</p>
+
+        <div class="navigation">
+            <a href="index.html">Back to Dashboard</a>
+            <a href="expenses.html">View Expenses</a>
+            <a href="add-expense.html">Add New Expense</a>
+        </div>
+
+        <div class="summary-cards">
+
+            <div class="summary-card">
+                <h3>Total Spent</h3>
+                <h2 id="total-amount">₹0.00</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Transactions</h3>
+                <h2 id="total-transactions">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>Average Expense</h3>
+                <h2 id="average-expense">₹0.00</h2>
+            </div>
+
+        </div>
+
+        <div class="category-section">
+            <h2>Category-wise Spending</h2>
+
+            <div id="category-list">
+                Loading summary...
+            </div>
+        </div>
+
+        <div class="chart-section">
+
+            <h2>Spending Distribution</h2>
+
+             <div class="chart-container">
+             <canvas id="spending-chart"></canvas>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/summary.js"></script>
+
+</body>
+</html>

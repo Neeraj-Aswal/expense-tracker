@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Expense<span>Track</span></h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="expenses.html">Expenses</a>
+                <a href="add-expense.html">Add Expense</a>
+                <a href="summary.html">Summary</a>
+                <a href="#" id="logout-link">Logout</a>
+            </nav>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="main-content">
+
+            <header class="top-header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back!</p>
+                </div>
+            </header>
+
+            <!-- Summary Cards -->
+            <section class="summary-cards">
+
+                <div class="card">
+                    <h3>Total Expenses</h3>
+                    <h2 id="total-expenses">₹0.00</h2>
+                </div>
+
+                <div class="card">
+                    <h3>This Month</h3>
+                    <h2 id="monthly-expenses">₹0.00</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Total Transactions</h3>
+                    <h2 id="total-transactions">0</h2>
+                </div>
+
+            </section>
+
+            <!-- Recent Expenses -->
+            <section class="expenses-section">
+                <h2>Recent Expenses</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="expense-list">
+                        <tr>
+                            <td colspan="4">No expenses found.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Monthly Spending Chart -->
+            <section class="chart-section">
+                <h2>Monthly Spending Trend</h2>
+                <div class="chart-container">
+                    <canvas id="monthly-chart"></canvas>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
